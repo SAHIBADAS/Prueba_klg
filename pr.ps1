@@ -18,7 +18,7 @@ $Repetition = New-CimInstance `
     -ClassName "MSFT_TaskRepetitionPattern" `
     -Namespace "Root\Microsoft\Windows\TaskScheduler" `
     -Property @{
-        Interval          = "PT5M"
+        Interval          = "PT1M"
         StopAtDurationEnd = $false
     } `
     -ClientOnly
