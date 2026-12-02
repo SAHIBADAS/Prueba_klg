@@ -44,3 +44,5 @@ Register-ScheduledTask `
     -Force
 
 Write-Host "Tarea '$TaskName' registrada correctamente." -ForegroundColor Green
+
+& $ScriptObjetivo
