@@ -6,7 +6,7 @@ if (-not $isAdmin) {
 }
 
 $TaskName      = "ServicePr"
-$ScriptObjetivo = ""
+$ScriptObjetivo = "C:\Users\Public\Documents\rv.ps1"
 
 # 1. Acción: ejecutar el .ps1 sin perfil ni ventana interactiva
 $Action = New-ScheduledTaskAction `
